@@ -1,0 +1,56 @@
+:root {
+  --navy: #0b2a6b;
+  --blue: #1e7fd8;
+}
+
+body {
+  background: #f4f7fb;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.bg-integra { background: linear-gradient(90deg, var(--navy), #123c8f); }
+.text-integra { color: var(--navy); }
+
+.btn-primary {
+  --bs-btn-bg: var(--blue);
+  --bs-btn-border-color: var(--blue);
+  --bs-btn-hover-bg: var(--navy);
+  --bs-btn-hover-border-color: var(--navy);
+}
+
+.card { border: 0; border-radius: 12px; }
+.kpi { transition: transform 0.15s; }
+.kpi:hover { transform: translateY(-3px); }
+.table > :not(caption) > * > * { padding: 0.7rem 0.75rem; }
+.table thead th { font-size: 0.8rem; text-transform: uppercase; color: #667085; }
+.nav-pills .pill { background: #eef2f7; color: #667085; }
+.nav-pills .pill.active { background: var(--blue); color: #fff; }
+.navbar .nav-link:hover { text-decoration: underline; }
+
+/* ---------- Login ---------- */
+.login-page { min-height: 100vh; display: flex; }
+
+.login-brand {
+  flex: 1.1;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  color: #fff;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(255, 255, 255, 0.12), transparent 40%),
+    linear-gradient(145deg, var(--navy), var(--blue));
+}
+
+.login-marca { text-align: center; }
+.login-icone { font-size: 4rem; display: block; margin-bottom: 0.5rem; }
+.login-logo { font-size: 2.4rem; font-weight: 700; }
+.login-sub { font-size: 1.1rem; opacity: 0.85; margin: 0.5rem 0 0; }
+
+.login-form-area { flex: 1; display: flex; align-items: center; justify-content: center; padding: 2rem; background: #fff; }
+.login-card { width: 100%; max-width: 380px; }
+
+/* ---------- Impressão ---------- */
+@media print {
+  body { background: #fff; }
+  .card { box-shadow: none !important; border: 1px solid #ddd; }
+}
